@@ -1,0 +1,26 @@
+[
+  {
+    "category": "FreeBots",
+    "name": "Over 2 - Simple",
+    "contract": "Over/Under",
+    "desc": "Buys Over 2 on Volatility 100 (1s) on every tick with a fixed stake of 0.35. Edit the stake or the market in the Bot Builder before you run it.",
+    "risk": "Over 2 wins when the last digit is 3 to 9, so it wins often, but one loss costs more than one win pays. Test on a demo account first.",
+    "file": "over2-simple.xml"
+  },
+  {
+    "category": "FreeBots",
+    "name": "Under 7 - Simple",
+    "contract": "Over/Under",
+    "desc": "Buys Under 7 on Volatility 100 (1s) on every tick with a fixed stake of 0.35. Edit the stake or the market in the Bot Builder before you run it.",
+    "risk": "Under 7 wins when the last digit is 0 to 6, so it wins often, but one loss costs more than one win pays. Test on a demo account first.",
+    "file": "under7-simple.xml"
+  },
+  {
+    "category": "FreeBots",
+    "name": "Over 2 - Take Profit and Stop Loss",
+    "contract": "Over/Under",
+    "desc": "Buys Over 2 with a stake of 0.35. It stops by itself when the total profit reaches 5 or the total loss reaches 5. A martingale factor is included and set to 1, which means the stake never grows.",
+    "risk": "Raising the martingale factor above 1 multiplies your stake after every loss and can empty an account quickly. Keep it at 1 unless you fully understand the risk. Test on a demo account first.",
+    "file": "over2-tp-sl.xml"
+  }
+]
